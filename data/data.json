@@ -4,6 +4,7 @@
   "clubName": "Spondon Dynamos FC",
   "season": "2026/27",
   "league": "Derby Junior League",
+  "results": false,
   "home": {
     "intro": "Grassroots football for under 8s, playing in the Derby Junior League. A safe, fun environment where children develop their skills, their confidence and a love of the game.",
     "aboutTitle": "Learning the game, together",
@@ -51,6 +52,94 @@
   },
   "fixtures": [
     {
+      "type": "league",
+      "date": "2026-09-06",
+      "time": "12:30",
+      "home": "Duffield Dynamo Falcons",
+      "away": "Spondon Dynamos Bolts",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "draw"
+    },
+    {
+      "type": "league",
+      "date": "2026-09-13",
+      "time": "12:30",
+      "home": "Spondon Dynamos Bolts",
+      "away": "Heanor Juniors Jaguars",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
+      "type": "league",
+      "date": "2026-09-20",
+      "time": "12:30",
+      "home": "Littleover Dazzlers Milan",
+      "away": "Spondon Dynamos Bolts",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
+      "type": "league",
+      "date": "2026-09-27",
+      "time": "12:30",
+      "home": "Spondon Dynamos Bolts",
+      "away": "Mickleover Juniors Boca",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
+      "type": "cup",
+      "date": "2026-10-04",
+      "time": "14:30",
+      "home": "Springwood United Bolts",
+      "away": "Spondon Dynamos Bolts",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer Shield - U8",
+      "result": "win"
+    },
+    {
+      "type": "league",
+      "date": "2026-10-11",
+      "time": "12:30",
+      "home": "Toton United Hawks",
+      "away": "Spondon Dynamos Bolts",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
+      "type": "league",
+      "date": "2026-10-18",
+      "time": "12:30",
+      "home": "Spondon Dynamos Bolts",
+      "away": "Alfreton Town Juniors Panthers",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
+      "type": "league",
+      "date": "2026-10-25",
+      "time": "12:30",
+      "home": "Allestree Juniors PSG",
+      "away": "Spondon Dynamos Bolts",
+      "venue": "University of Derby",
+      "pitch": null,
+      "competition": "Euro Soccer - U8 Group 4",
+      "result": "win"
+    },
+    {
       "type": "cup",
       "date": "2026-11-15",
       "time": "13:30",
@@ -58,7 +147,8 @@
       "away": "Spondon Dynamos Bolts",
       "venue": "University of Derby",
       "pitch": "Pitch 4",
-      "competition": "Euro Soccer Shield - U8"
+      "competition": "Euro Soccer Shield - U8",
+      "result": "win"
     },
     {
       "type": "league",
@@ -67,8 +157,9 @@
       "home": "Spondon Dynamos Bolts",
       "away": "Heanor Town Juniors Hazards",
       "venue": "University of Derby",
-      "pitch": null,
-      "competition": "Euro Soccer - U8 Group 3"
+      "pitch": "Pitch 2",
+      "competition": "Euro Soccer - U8 Group 3",
+      "result": "win"
     },
     {
       "type": "league",
@@ -77,7 +168,7 @@
       "home": "Holbrook Sports Sharks",
       "away": "Spondon Dynamos Bolts",
       "venue": "University of Derby",
-      "pitch": null,
+      "pitch": "Pitch 4",
       "competition": "Euro Soccer - U8 Group 3"
     },
     {
@@ -87,7 +178,17 @@
       "home": "Spondon Dynamos Bolts",
       "away": "Mickleover '95 Lions",
       "venue": "University of Derby",
-      "pitch": null,
+      "pitch": "Pitch 4",
+      "competition": "Euro Soccer - U8 Group 3"
+    },
+    {
+      "type": "league",
+      "date": "2026-12-20",
+      "time": "11:30",
+      "home": "Spondon Dynamos Bolts",
+      "away": "Darley Sports Monaco",
+      "venue": "University of Derby",
+      "pitch": "Pitch 1",
       "competition": "Euro Soccer - U8 Group 3"
     },
     {
