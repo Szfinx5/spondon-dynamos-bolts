@@ -10,6 +10,7 @@ import {
   fixtureKey,
   groupByMonth,
   todayIso,
+  showResults,
   upcoming,
 } from "../../lib/fixtures";
 
@@ -27,7 +28,7 @@ export default function Fixtures() {
 
   const status = (date: string, key: string) => {
     if (next && key === fixtureKey(next)) return "next";
-    if (today && date < today) return "awaiting";
+    if (showResults && today && date < today) return "awaiting";
     return undefined;
   };
 
@@ -62,11 +63,15 @@ export default function Fixtures() {
           ))}
 
           <p className={styles.note}>
-            Looking for how we got on? See the{" "}
-            <Link href="/results" className={shared.link}>
-              results
-            </Link>
-            .{" "}
+            {showResults && (
+              <>
+                Looking for how we got on? See the{" "}
+                <Link href="/results" className={shared.link}>
+                  results
+                </Link>
+                .{" "}
+              </>
+            )}
             {leagueLink && (
               <>
                 Kick-off times and pitches can change. Check the latest on{" "}

@@ -10,7 +10,12 @@ import {
   groupByMonth,
   Outcome,
   played,
+  showResults,
 } from "../../lib/fixtures";
+
+// With "results": false in data.json the page is not built, so /results is a 404
+export const getStaticProps = () =>
+  showResults ? { props: {} } : { notFound: true as const };
 
 const months = groupByMonth(played);
 

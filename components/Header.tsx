@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useRouter } from "next/router";
 import styles from "../styles/Header.module.css";
 import data from "../data/data.json";
+import { showResults } from "../lib/fixtures";
 
 const menuItems = [
   { label: "Home", href: "/" },
@@ -11,7 +12,7 @@ const menuItems = [
   { label: "Sponsors", href: "/sponsors" },
   { label: "Parent Consent", href: "/parent-consent" },
   { label: "Fixtures", href: "/fixtures" },
-  { label: "Results", href: "/results" },
+  ...(showResults ? [{ label: "Results", href: "/results" }] : []),
 ];
 
 const Header = () => {

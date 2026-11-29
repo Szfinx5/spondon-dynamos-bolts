@@ -19,6 +19,9 @@ export interface Fixture {
 
 export type Outcome = "win" | "draw" | "loss";
 
+// "results": false in data.json hides the Results page and every mention of results
+export const showResults = data.results;
+
 // Our team's name as it appears on FA Full-Time
 export const BOLTS = "Spondon Dynamos Bolts";
 export const isBolts = (team: string) => team === BOLTS;
