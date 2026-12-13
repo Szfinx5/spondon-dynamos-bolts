@@ -169,7 +169,8 @@
       "away": "Spondon Dynamos Bolts",
       "venue": "University of Derby",
       "pitch": "Pitch 4",
-      "competition": "Euro Soccer - U8 Group 3"
+      "competition": "Euro Soccer - U8 Group 3",
+      "result": "win"
     },
     {
       "type": "league",
@@ -178,8 +179,9 @@
       "home": "Spondon Dynamos Bolts",
       "away": "Mickleover '95 Lions",
       "venue": "University of Derby",
-      "pitch": "Pitch 4",
-      "competition": "Euro Soccer - U8 Group 3"
+      "pitch": "Pitch 2",
+      "competition": "Euro Soccer - U8 Group 3",
+      "result": "win"
     },
     {
       "type": "league",
@@ -240,6 +242,16 @@
       "venue": "University of Derby",
       "pitch": null,
       "competition": "Euro Soccer - U8 Group 3"
+    },
+    {
+      "type": "cup",
+      "date": "2027-02-07",
+      "time": "12:30",
+      "home": "Spondon Dynamos Bolts",
+      "away": "Duffield Dynamo Falcons",
+      "venue": "University of Derby",
+      "pitch": "To be allocated",
+      "competition": "Euro Soccer Shield - U8"
     }
   ],
   "sponsors": [
