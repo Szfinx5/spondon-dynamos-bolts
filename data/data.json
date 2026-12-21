@@ -45,7 +45,7 @@
     "matches": [
       {
         "day": "Sunday",
-        "time": "12:30",
+        "time": "11:30",
         "location": "University of Derby"
       }
     ]
@@ -191,7 +191,8 @@
       "away": "Darley Sports Monaco",
       "venue": "University of Derby",
       "pitch": "Pitch 1",
-      "competition": "Euro Soccer - U8 Group 3"
+      "competition": "Euro Soccer - U8 Group 3",
+      "result": "draw"
     },
     {
       "type": "league",
@@ -200,7 +201,7 @@
       "home": "Spondon Dynamos Bolts",
       "away": "Belper United Hotshots",
       "venue": "University of Derby",
-      "pitch": null,
+      "pitch": "Pitch 4",
       "competition": "Euro Soccer - U8 Group 3"
     },
     {
@@ -210,7 +211,7 @@
       "home": "Belper United Rockets",
       "away": "Spondon Dynamos Bolts",
       "venue": "University of Derby",
-      "pitch": null,
+      "pitch": "Pitch 4",
       "competition": "Euro Soccer - U8 Group 3"
     },
     {
@@ -220,7 +221,7 @@
       "home": "Spondon Dynamos Bolts",
       "away": "Darley Sports Monaco",
       "venue": "University of Derby",
-      "pitch": null,
+      "pitch": "Pitch 1",
       "competition": "Euro Soccer - U8 Group 3"
     },
     {
