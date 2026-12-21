@@ -191,7 +191,8 @@
       "away": "Darley Sports Monaco",
       "venue": "University of Derby",
       "pitch": "Pitch 1",
-      "competition": "Euro Soccer - U8 Group 3"
+      "competition": "Euro Soccer - U8 Group 3",
+      "result": "draw"
     },
     {
       "type": "league",
